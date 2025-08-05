@@ -1,0 +1,121 @@
+body {
+    margin: 0;
+    padding: 50px;
+    min-height: 100vh;
+    background-color: #222;
+    font-family: Arial, sans-serif;
+}
+
+/* Styles for all buttons */
+button {
+    position: relative;
+    padding: 15px 30px;
+    font-size: 18px;
+    background: linear-gradient(45deg, #667eea, #764ba2);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+    margin: 20px;
+    overflow: visible;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+/* Specific styles for buttons with star effect */
+.star-effect {
+    background: linear-gradient(45deg, #f093fb, #f5576c);
+}
+
+.star-effect:hover {
+    background: linear-gradient(45deg, #4facfe, #00f2fe);
+}
+
+/* Dynamically created star container */
+.stars-container {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+    z-index: 10;
+}
+
+/* Styles for each star */
+.star {
+    position: absolute;
+    font-size: 20px;
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0);
+    transition: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    top: 0;
+    left: 0;
+}
+
+/* Animation of stars when hovering over the parent button */
+.star-effect:hover .star {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+}
+
+/* Specific positions for each star */
+.star-effect:hover .star:nth-child(1) {
+    transform: translate(-50%, -50%) scale(1) translate(80px, -40px);
+}
+
+.star-effect:hover .star:nth-child(2) {
+    transform: translate(-50%, -50%) scale(1) translate(-60px, -30px);
+}
+
+.star-effect:hover .star:nth-child(3) {
+    transform: translate(-50%, -50%) scale(1) translate(-70px, 40px);
+}
+
+.star-effect:hover .star:nth-child(4) {
+    transform: translate(-50%, -50%) scale(1) translate(70px, 50px);
+}
+
+.star-effect:hover .star:nth-child(5) {
+    transform: translate(-50%, -50%) scale(1) translate(-90px, -10px);
+}
+
+.star-effect:hover .star:nth-child(6) {
+    transform: translate(-50%, -50%) scale(1) translate(50px, -70px);
+}
+
+.star-effect:hover .star:nth-child(7) {
+    transform: translate(-50%, -50%) scale(1) translate(-40px, 70px);
+}
+
+/* Styles to organize the demo buttons */
+.demo-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh;
+}
+
+.demo-section {
+    text-align: center;
+    margin: 30px 0;
+}
+
+h1 {
+    color: white;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+h2 {
+    color: #ccc;
+    margin-bottom: 20px;
+}
+
+.normal-button {
+    background: linear-gradient(45deg, #36d1dc, #5b86e5);
+}
